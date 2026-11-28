@@ -192,7 +192,7 @@ WebNest contains **zero ads, zero analytics, and zero background telemetry**. Ev
 ## Installation & Quick Start
 
 ### Option A — Install APK (Fastest)
-1. Download `WebNest-debug.apk` from [**GitHub Releases**](https://github.com/mochivex/WebNest/releases).
+1. Download the latest version of WebNest from the [**GitHub Releases**](https://github.com/mochivex/WebNest/releases) page.
 2. Enable **Install unknown apps** when prompted by Android and open WebNest.
 3. Tap **+ New** on Home/Projects (or jump directly to the **Editor** tab) to import a ZIP/GitHub repo or code in the live Playground.
 
