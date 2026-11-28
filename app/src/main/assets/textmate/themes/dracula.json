@@ -1,0 +1,21 @@
+{
+  "name": "dracula",
+  "colors": {
+    "editor.background": "#282A36",
+    "editor.foreground": "#F8F8F2",
+    "editorLineNumber.foreground": "#6272A4",
+    "editorLineNumber.activeForeground": "#F8F8F2",
+    "editor.lineHighlightBackground": "#44475A",
+    "editor.selectionBackground": "#44475A",
+    "editorCursor.foreground": "#F8F8F2",
+    "editorIndentGuide.background": "#383B4A"
+  },
+  "tokenColors": [
+    { "scope": ["comment"], "settings": { "foreground": "#6272A4", "fontStyle": "italic" } },
+    { "scope": ["entity.name.tag", "keyword", "keyword.control"], "settings": { "foreground": "#FF79C6" } },
+    { "scope": ["entity.other.attribute-name", "entity.name.function"], "settings": { "foreground": "#50FA7B" } },
+    { "scope": ["string"], "settings": { "foreground": "#F1FA8C" } },
+    { "scope": ["storage.type", "support.type.property-name", "support.class.builtin"], "settings": { "foreground": "#8BE9FD" } },
+    { "scope": ["constant.numeric", "constant.language", "constant.other.color"], "settings": { "foreground": "#BD93F9" } }
+  ]
+}

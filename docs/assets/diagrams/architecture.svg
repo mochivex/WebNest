@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" fill="none">
+  <rect width="960" height="420" rx="24" fill="#0F152B"/>
+  <rect x="2" y="2" width="956" height="416" rx="22" stroke="#2B3768" stroke-width="2"/>
+  <text x="36" y="46" fill="#F4F6FF" font-family="sans-serif" font-size="22" font-weight="700">WebNest Local-First Architecture (42,074 LOC)</text>
+  <text x="36" y="70" fill="#99A8D8" font-family="sans-serif" font-size="13">Jetpack Compose UI • Single StateFlow ViewModel • Modular Engines • Local Room + DataStore</text>
+
+  <!-- Layer 1: Presentation -->
+  <rect x="36" y="100" width="204" height="270" rx="18" fill="#182246" stroke="#5F6DF2" stroke-width="2"/>
+  <rect x="52" y="116" width="172" height="32" rx="10" fill="#5F6DF2"/>
+  <text x="138" y="137" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="700">Compose UI + Soft Clay</text>
+  <text x="54" y="176" fill="#E6EBFF" font-family="sans-serif" font-size="12">• Home &amp; Projects (FAB)</text>
+  <text x="54" y="202" fill="#E6EBFF" font-family="sans-serif" font-size="12">• Sora + TextMate IDE</text>
+  <text x="54" y="228" fill="#E6EBFF" font-family="sans-serif" font-size="12">• Local Server Dashboard</text>
+  <text x="54" y="254" fill="#E6EBFF" font-family="sans-serif" font-size="12">• Appearance &amp; Security</text>
+  <text x="54" y="280" fill="#E6EBFF" font-family="sans-serif" font-size="12">• Isolated WebApp Runner</text>
+  <text x="54" y="316" fill="#94A5DC" font-family="monospace" font-size="11">ui/screens • ui/editor</text>
+  <text x="54" y="336" fill="#94A5DC" font-family="monospace" font-size="11">ui/components • ui/theme</text>
+
+  <!-- Arrow 1->2 -->
+  <path d="M244 235h32" stroke="#8091FF" stroke-width="3" stroke-linecap="round"/>
+  <path d="M270 229l8 6-8 6" fill="#8091FF"/>
+
+  <!-- Layer 2: ViewModel -->
+  <rect x="280" y="140" width="176" height="190" rx="18" fill="#182246" stroke="#A788F5" stroke-width="2"/>
+  <rect x="296" y="156" width="144" height="32" rx="10" fill="#A788F5"/>
+  <text x="368" y="177" text-anchor="middle" fill="#0B1021" font-family="sans-serif" font-size="13" font-weight="700">WebNestViewModel</text>
+  <text x="298" y="216" fill="#E6EBFF" font-family="sans-serif" font-size="12">StateFlow Reactive Hub</text>
+  <text x="298" y="242" fill="#C6D0F5" font-family="sans-serif" font-size="12">• Debounced Editor Save</text>
+  <text x="298" y="266" fill="#C6D0F5" font-family="sans-serif" font-size="12">• Import &amp; Conflict Flow</text>
+  <text x="298" y="290" fill="#C6D0F5" font-family="sans-serif" font-size="12">• Lock &amp; Timer Guards</text>
+
+  <!-- Arrow 2->3 -->
+  <path d="M460 200h34M460 270h34" stroke="#56B4F9" stroke-width="3" stroke-linecap="round"/>
+  <path d="M488 194l8 6-8 6M488 264l8 6-8 6" fill="#56B4F9"/>
+
+  <!-- Layer 3: Engines -->
+  <rect x="498" y="100" width="218" height="270" rx="18" fill="#182246" stroke="#1E9E75" stroke-width="2"/>
+  <rect x="514" y="116" width="186" height="32" rx="10" fill="#1E9E75"/>
+  <text x="607" y="137" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="700">Core Engines (IO)</text>
+  <text x="516" y="176" fill="#E6EBFF" font-family="sans-serif" font-size="12">• ZipProjectManager</text>
+  <text x="516" y="200" fill="#E6EBFF" font-family="sans-serif" font-size="12">• LocalProjectWebViewClient</text>
+  <text x="516" y="224" fill="#E6EBFF" font-family="sans-serif" font-size="12">• LocalHttpServerService</text>
+  <text x="516" y="248" fill="#E6EBFF" font-family="sans-serif" font-size="12">• SshReverseTunnelManager</text>
+  <text x="516" y="272" fill="#E6EBFF" font-family="sans-serif" font-size="12">• AiCodeParser &amp; Formatter</text>
+  <text x="516" y="296" fill="#E6EBFF" font-family="sans-serif" font-size="12">• HealthAnalyzer &amp; Fixer</text>
+  <text x="516" y="320" fill="#E6EBFF" font-family="sans-serif" font-size="12">• VersionHistory &amp; Crypto</text>
+
+  <!-- Arrow 3->4 -->
+  <path d="M720 235h32" stroke="#DF742B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M746 229l8 6-8 6" fill="#DF742B"/>
+
+  <!-- Layer 4: Storage -->
+  <rect x="756" y="100" width="168" height="270" rx="18" fill="#182246" stroke="#DF742B" stroke-width="2"/>
+  <rect x="772" y="116" width="136" height="32" rx="10" fill="#DF742B"/>
+  <text x="840" y="137" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="700">Local Persistence</text>
+  <text x="774" y="182" fill="#E6EBFF" font-family="sans-serif" font-size="12" font-weight="700">Room SQLite</text>
+  <text x="774" y="202" fill="#B5C2EA" font-family="sans-serif" font-size="11">Projects, slugs &amp; locks</text>
+  <text x="774" y="242" fill="#E6EBFF" font-family="sans-serif" font-size="12" font-weight="700">DataStore Prefs</text>
+  <text x="774" y="262" fill="#B5C2EA" font-family="sans-serif" font-size="11">Theme, Editor &amp; Server</text>
+  <text x="774" y="302" fill="#E6EBFF" font-family="sans-serif" font-size="12" font-weight="700">App Private Storage</text>
+  <text x="774" y="322" fill="#B5C2EA" font-family="sans-serif" font-size="11">projects/, playground/,</text>
+  <text x="774" y="340" fill="#B5C2EA" font-family="sans-serif" font-size="11">versions/ &amp; trash/</text>
+</svg>

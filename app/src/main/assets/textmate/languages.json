@@ -1,0 +1,34 @@
+{
+  "languages": [
+    {
+      "grammar": "textmate/html.tmLanguage.json",
+      "name": "html",
+      "scopeName": "text.html.basic",
+      "languageConfiguration": "textmate/html-configuration.json"
+    },
+    {
+      "grammar": "textmate/css.tmLanguage.json",
+      "name": "css",
+      "scopeName": "source.css",
+      "languageConfiguration": "textmate/css-configuration.json"
+    },
+    {
+      "grammar": "textmate/javascript.tmLanguage.json",
+      "name": "javascript",
+      "scopeName": "source.js",
+      "languageConfiguration": "textmate/js-configuration.json"
+    },
+    {
+      "grammar": "textmate/json.tmLanguage.json",
+      "name": "json",
+      "scopeName": "source.json",
+      "languageConfiguration": "textmate/json-configuration.json"
+    },
+    {
+      "grammar": "textmate/markdown.tmLanguage.json",
+      "name": "markdown",
+      "scopeName": "text.html.markdown",
+      "languageConfiguration": "textmate/md-configuration.json"
+    }
+  ]
+}

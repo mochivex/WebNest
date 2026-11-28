@@ -1,0 +1,21 @@
+{
+  "name": "solarized_light",
+  "colors": {
+    "editor.background": "#FDF6E3",
+    "editor.foreground": "#586E75",
+    "editorLineNumber.foreground": "#93A1A1",
+    "editorLineNumber.activeForeground": "#268BD2",
+    "editor.lineHighlightBackground": "#EEE8D5",
+    "editor.selectionBackground": "#DDD6C1",
+    "editorCursor.foreground": "#268BD2",
+    "editorIndentGuide.background": "#E6DFCB"
+  },
+  "tokenColors": [
+    { "scope": ["comment"], "settings": { "foreground": "#93A1A1", "fontStyle": "italic" } },
+    { "scope": ["entity.name.tag", "support.class.builtin", "entity.name.function"], "settings": { "foreground": "#268BD2" } },
+    { "scope": ["entity.other.attribute-name", "support.type.property-name"], "settings": { "foreground": "#657B83" } },
+    { "scope": ["string"], "settings": { "foreground": "#2AA198" } },
+    { "scope": ["keyword", "storage.type", "keyword.control"], "settings": { "foreground": "#859900" } },
+    { "scope": ["constant.numeric", "constant.language", "constant.other.color"], "settings": { "foreground": "#CB4B16" } }
+  ]
+}

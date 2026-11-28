@@ -1,0 +1,69 @@
+name: Bug Report
+description: Report a crash, rendering bug, editor issue, or local server problem in WebNest
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue in **WebNest**! Please share clear reproduction steps so we can fix it quickly.
+  - type: input
+    id: version
+    attributes:
+      label: WebNest Version
+      description: Found in Settings > About (e.g., 1.0.0 Build 1)
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device & Android Version
+      description: Found in Settings > About > Device & Diagnostics (use Copy debug info if helpful)
+      placeholder: "e.g. Pixel 7 / Redmi Note 12, Android 14 (API 34)"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Feature Area
+      options:
+        - Home & Projects Library
+        - ZIP / GitHub / AI Paste Import
+        - Offline WebView Runner
+        - Code Editor & Playground (Sora / TextMate)
+        - Local HTTP Server & Share Online Tunnel
+        - Appearance & Customization
+        - Security, App Lock & Backup
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of the bug.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      value: |
+        1. Open WebNest
+        2. Go to ...
+        3. Tap ...
+        4. Observe error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen?
+  - type: textarea
+    id: logs
+    attributes:
+      label: Debug Info / Console Logs (optional)
+      description: Paste output from "Copy debug info" or In-App Web Console (redact any private URLs/PINs).
+      render: text

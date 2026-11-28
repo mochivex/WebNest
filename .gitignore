@@ -1,0 +1,29 @@
+*.iml
+.gradle/
+.kotlin/
+local.properties
+.env
+.idea/
+.DS_Store
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Secrets, keystores & build outputs
+*.apk
+*.aab
+*.jks
+*.keystore
+apk-output/
+.build-outputs/
+.aistudio/
+
+# Additional sensitive files
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/

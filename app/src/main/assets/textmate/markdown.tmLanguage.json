@@ -1,0 +1,35 @@
+{
+  "name": "Markdown",
+  "scopeName": "text.html.markdown",
+  "patterns": [
+    {
+      "name": "markup.heading.markdown",
+      "match": "^#{1,6}\\s+.*$"
+    },
+    {
+      "name": "markup.fenced_code.block.markdown",
+      "begin": "^```[a-zA-Z0-9_-]*",
+      "end": "^```$"
+    },
+    {
+      "name": "markup.inline.raw.string.markdown",
+      "match": "`[^`]+`"
+    },
+    {
+      "name": "markup.bold.markdown",
+      "match": "\\*\\*[^*]+\\*\\*|__[^_]+__"
+    },
+    {
+      "name": "markup.italic.markdown",
+      "match": "\\*[^*]+\\*|_[^_]+_"
+    },
+    {
+      "name": "markup.underline.link.markdown",
+      "match": "\\[[^\\]]+\\]\\([^)]+\\)"
+    },
+    {
+      "name": "markup.list.unnumbered.markdown",
+      "match": "^\\s*[-*+]\\s+"
+    }
+  ]
+}

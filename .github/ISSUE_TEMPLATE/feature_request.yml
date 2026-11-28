@@ -1,0 +1,43 @@
+name: Feature Request
+description: Suggest an improvement, editor capability, or customization idea for WebNest
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea that makes **WebNest** a better offline HTML studio? Share it below!
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Editor & Playground
+        - Project Importer & Manager
+        - Offline WebView Runtime
+        - Local HTTP Server & Tunneling
+        - Soft Clay UI & Appearance
+        - Security & Backup
+        - Documentation / Localization
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Workflow Gap
+      description: What are you trying to do that currently feels difficult or missing?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the behavior, UI flow, or setting you'd like to see.
+    validations:
+      required: true
+  - type: checkboxes
+    id: offline
+    attributes:
+      label: Offline-First Check
+      options:
+        - label: This feature can work offline or strictly opt-in without hidden tracking/analytics.

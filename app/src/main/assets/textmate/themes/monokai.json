@@ -1,0 +1,21 @@
+{
+  "name": "monokai",
+  "colors": {
+    "editor.background": "#272822",
+    "editor.foreground": "#F8F8F2",
+    "editorLineNumber.foreground": "#90908A",
+    "editorLineNumber.activeForeground": "#F8F8F2",
+    "editor.lineHighlightBackground": "#3E3D32",
+    "editor.selectionBackground": "#49483E",
+    "editorCursor.foreground": "#F8F8F0",
+    "editorIndentGuide.background": "#3B3A32"
+  },
+  "tokenColors": [
+    { "scope": ["comment"], "settings": { "foreground": "#75715E", "fontStyle": "italic" } },
+    { "scope": ["entity.name.tag", "keyword", "keyword.operator", "keyword.other"], "settings": { "foreground": "#F92672" } },
+    { "scope": ["entity.other.attribute-name", "entity.name.function"], "settings": { "foreground": "#A6E22E" } },
+    { "scope": ["string"], "settings": { "foreground": "#E6DB74" } },
+    { "scope": ["storage.type", "support.type.property-name", "support.class.builtin"], "settings": { "foreground": "#66D9EF" } },
+    { "scope": ["constant.numeric", "constant.language", "constant.other.color"], "settings": { "foreground": "#AE81FF" } }
+  ]
+}
